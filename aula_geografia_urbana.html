@@ -1,0 +1,1437 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aula Completa — Geografia Urbana | Vestibular</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1a1612;
+    --paper:#f5f0e6;
+    --paper-2:#ede5d3;
+    --terracotta:#b85042;
+    --terracotta-deep:#8a3a30;
+    --navy:#1e3a52;
+    --navy-deep:#122538;
+    --moss:#4a5d3a;
+    --gold:#c89849;
+    --rule:#d6cab2;
+    --highlight:#fff4d6;
+    --shadow:rgba(26,22,18,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    line-height:1.7;
+    font-size:17px;
+    -webkit-font-smoothing:antialiased;
+  }
+  /* Background grain texture */
+  body::before{
+    content:"";
+    position:fixed;inset:0;
+    pointer-events:none;
+    background-image:
+      radial-gradient(circle at 1px 1px, rgba(26,22,18,.04) 1px, transparent 0);
+    background-size:20px 20px;
+    z-index:0;
+  }
+  .wrap{max-width:980px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+
+  /* ============== HEADER ============== */
+  header.hero{
+    background:linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 60%, var(--terracotta-deep) 100%);
+    color:var(--paper);
+    padding:80px 0 90px;
+    margin-bottom:60px;
+    position:relative;
+    overflow:hidden;
+  }
+  header.hero::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background-image:
+      linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px);
+    background-size:60px 60px;
+    pointer-events:none;
+  }
+  .eyebrow{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    letter-spacing:.3em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:18px;
+  }
+  h1.title{
+    font-family:'Fraunces',serif;
+    font-weight:800;
+    font-size:clamp(40px,6vw,72px);
+    line-height:1;
+    letter-spacing:-.02em;
+    margin-bottom:18px;
+  }
+  h1.title em{
+    font-style:italic;
+    color:var(--gold);
+    font-weight:400;
+  }
+  .subtitle{
+    font-family:'Fraunces',serif;
+    font-style:italic;
+    font-size:22px;
+    color:rgba(245,240,230,.85);
+    max-width:680px;
+    line-height:1.4;
+  }
+  .meta-row{
+    display:flex;flex-wrap:wrap;gap:24px;
+    margin-top:36px;
+    padding-top:28px;
+    border-top:1px solid rgba(245,240,230,.18);
+    font-size:13px;
+    color:rgba(245,240,230,.75);
+  }
+  .meta-row span strong{color:var(--gold);font-weight:600}
+
+  /* ============== INDEX ============== */
+  .toc{
+    background:var(--paper-2);
+    border:1px solid var(--rule);
+    padding:32px 36px;
+    margin-bottom:60px;
+    border-radius:2px;
+  }
+  .toc h3{
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px;
+    letter-spacing:.25em;
+    text-transform:uppercase;
+    color:var(--terracotta-deep);
+    margin-bottom:20px;
+  }
+  .toc ol{
+    list-style:none;
+    counter-reset:toc;
+    columns:2;
+    column-gap:32px;
+  }
+  .toc li{
+    counter-increment:toc;
+    padding:8px 0;
+    border-bottom:1px dotted var(--rule);
+    font-size:15px;
+    break-inside:avoid;
+  }
+  .toc li::before{
+    content:counter(toc,decimal-leading-zero);
+    font-family:'JetBrains Mono',monospace;
+    color:var(--terracotta);
+    margin-right:14px;
+    font-size:12px;
+  }
+  .toc a{color:var(--ink);text-decoration:none;border-bottom:1px solid transparent}
+  .toc a:hover{border-bottom-color:var(--terracotta)}
+
+  /* ============== SECTION HEADERS ============== */
+  section{margin-bottom:80px;scroll-margin-top:24px}
+  .chapter-num{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    letter-spacing:.3em;
+    color:var(--terracotta);
+    text-transform:uppercase;
+    margin-bottom:8px;
+  }
+  h2{
+    font-family:'Fraunces',serif;
+    font-size:clamp(32px,4.5vw,46px);
+    font-weight:800;
+    line-height:1.05;
+    letter-spacing:-.015em;
+    margin-bottom:8px;
+    color:var(--ink);
+  }
+  .section-lead{
+    font-family:'Fraunces',serif;
+    font-style:italic;
+    font-size:20px;
+    color:var(--navy);
+    margin:18px 0 36px;
+    padding-left:18px;
+    border-left:3px solid var(--terracotta);
+    line-height:1.45;
+  }
+  h3{
+    font-family:'Fraunces',serif;
+    font-size:26px;
+    font-weight:600;
+    margin:36px 0 14px;
+    color:var(--navy-deep);
+    letter-spacing:-.01em;
+  }
+  h4{
+    font-family:'Inter',sans-serif;
+    font-size:17px;
+    font-weight:700;
+    margin:22px 0 10px;
+    color:var(--terracotta-deep);
+    text-transform:uppercase;
+    letter-spacing:.04em;
+  }
+  p{margin-bottom:16px}
+  strong{color:var(--navy-deep);font-weight:700}
+  em{font-style:italic}
+
+  /* ============== CONCEPT CARDS ============== */
+  .concept-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:18px;
+    margin:24px 0;
+  }
+  .concept{
+    background:#fff;
+    border:1px solid var(--rule);
+    border-left:4px solid var(--terracotta);
+    padding:20px 22px;
+    border-radius:2px;
+    box-shadow:0 1px 0 var(--shadow);
+  }
+  .concept .label{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    color:var(--terracotta);
+    margin-bottom:8px;
+  }
+  .concept .term{
+    font-family:'Fraunces',serif;
+    font-size:22px;
+    font-weight:600;
+    color:var(--navy-deep);
+    margin-bottom:6px;
+  }
+  .concept p{font-size:15px;margin:0;line-height:1.55}
+
+  /* ============== HIGHLIGHT BOXES ============== */
+  .box{
+    padding:22px 26px;
+    margin:24px 0;
+    border-radius:3px;
+    position:relative;
+  }
+  .box .tag{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    letter-spacing:.25em;
+    text-transform:uppercase;
+    margin-bottom:10px;
+    display:block;
+    font-weight:600;
+  }
+  .box.complement{background:#f4ecdc;border-left:4px solid var(--gold)}
+  .box.complement .tag{color:#7a5a1a}
+  .box.warning{background:#fbeae6;border-left:4px solid var(--terracotta)}
+  .box.warning .tag{color:var(--terracotta-deep)}
+  .box.exam{background:#e7eef2;border-left:4px solid var(--navy)}
+  .box.exam .tag{color:var(--navy-deep)}
+  .box.tip{background:#e9efe2;border-left:4px solid var(--moss)}
+  .box.tip .tag{color:#3a4a2c}
+  .box p:last-child{margin-bottom:0}
+
+  /* ============== TABLES ============== */
+  .table-wrap{overflow-x:auto;margin:24px 0}
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:15px;
+    background:#fff;
+    border:1px solid var(--rule);
+  }
+  th{
+    background:var(--navy-deep);
+    color:var(--paper);
+    text-align:left;
+    padding:14px 16px;
+    font-family:'Inter',sans-serif;
+    font-weight:600;
+    font-size:13px;
+    text-transform:uppercase;
+    letter-spacing:.05em;
+  }
+  td{
+    padding:14px 16px;
+    border-top:1px solid var(--rule);
+    vertical-align:top;
+  }
+  tr:nth-child(even) td{background:#faf6ec}
+  td strong{color:var(--terracotta-deep)}
+
+  /* ============== TIMELINE ============== */
+  .timeline{
+    position:relative;
+    margin:32px 0;
+    padding-left:32px;
+  }
+  .timeline::before{
+    content:"";
+    position:absolute;
+    left:8px;top:0;bottom:0;
+    width:2px;background:var(--terracotta);
+  }
+  .tl-item{
+    position:relative;
+    margin-bottom:36px;
+    background:#fff;
+    border:1px solid var(--rule);
+    padding:22px 26px;
+    border-radius:3px;
+  }
+  .tl-item::before{
+    content:"";
+    position:absolute;
+    left:-32px;top:24px;
+    width:18px;height:18px;
+    background:var(--terracotta);
+    border:4px solid var(--paper);
+    border-radius:50%;
+    box-shadow:0 0 0 2px var(--terracotta);
+  }
+  .tl-period{
+    font-family:'JetBrains Mono',monospace;
+    font-size:13px;
+    color:var(--terracotta);
+    font-weight:600;
+    margin-bottom:4px;
+  }
+  .tl-title{
+    font-family:'Fraunces',serif;
+    font-size:22px;
+    font-weight:600;
+    color:var(--navy-deep);
+    margin-bottom:12px;
+  }
+  .tl-item ul{margin:8px 0 0 20px}
+  .tl-item li{margin-bottom:6px}
+
+  /* ============== HIERARCHY PYRAMID ============== */
+  .pyramid{
+    margin:32px 0;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:6px;
+  }
+  .pyr-row{
+    color:#fff;
+    padding:14px 28px;
+    text-align:center;
+    font-weight:600;
+    font-family:'Inter',sans-serif;
+    font-size:15px;
+    border-radius:3px;
+    box-shadow:0 2px 6px var(--shadow);
+    width:100%;
+    max-width:680px;
+  }
+  .pyr-row small{display:block;font-weight:400;font-size:12px;opacity:.85;margin-top:3px}
+  .pyr-1{background:#5a1f1a;width:40%}
+  .pyr-2{background:#8a3a30;width:55%}
+  .pyr-3{background:#b85042;width:70%}
+  .pyr-4{background:#c98a4a;width:82%}
+  .pyr-5{background:#d6a35c;width:92%;color:#3d2a10}
+  .pyr-6{background:#e8c885;width:100%;color:#3d2a10}
+
+  /* ============== SCHEME BOX (ASCII-like) ============== */
+  .scheme{
+    background:#fff;
+    border:1px solid var(--rule);
+    padding:24px;
+    margin:24px 0;
+    font-family:'JetBrains Mono',monospace;
+    font-size:13px;
+    line-height:1.7;
+    border-radius:3px;
+    overflow-x:auto;
+    color:var(--navy-deep);
+  }
+  .scheme b{color:var(--terracotta-deep)}
+
+  /* ============== SVG DIAGRAMS ============== */
+  .diagram{
+    background:#fff;
+    border:1px solid var(--rule);
+    padding:20px;
+    margin:24px 0;
+    border-radius:3px;
+    text-align:center;
+  }
+  .diagram svg{max-width:100%;height:auto}
+  .diagram-caption{
+    font-family:'Fraunces',serif;
+    font-style:italic;
+    font-size:14px;
+    color:#5a4a38;
+    margin-top:12px;
+  }
+
+  /* ============== LISTS ============== */
+  ul.clean,ol.clean{margin:14px 0 14px 22px}
+  ul.clean li,ol.clean li{margin-bottom:8px;padding-left:4px}
+  ul.clean li::marker{color:var(--terracotta);font-weight:700}
+  ol.clean li::marker{color:var(--terracotta);font-weight:700;font-family:'JetBrains Mono',monospace}
+
+  /* ============== VIDEO CARDS ============== */
+  .video-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:16px;
+    margin:24px 0;
+  }
+  .video{
+    background:#fff;
+    border:1px solid var(--rule);
+    padding:18px 20px;
+    border-radius:3px;
+    border-top:4px solid var(--navy);
+  }
+  .video .channel{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    letter-spacing:.15em;
+    text-transform:uppercase;
+    color:var(--terracotta);
+    margin-bottom:6px;
+  }
+  .video .vtitle{
+    font-family:'Fraunces',serif;
+    font-size:17px;
+    font-weight:600;
+    color:var(--navy-deep);
+    margin-bottom:6px;
+    line-height:1.25;
+  }
+  .video p{font-size:13.5px;margin:0;color:#4a3f30;line-height:1.5}
+
+  /* ============== Q&A / Pegadinhas ============== */
+  .pegadinha{
+    border:1px dashed var(--terracotta);
+    background:#fdf6f0;
+    padding:18px 22px;
+    margin:18px 0;
+    border-radius:3px;
+  }
+  .pegadinha .q{
+    font-weight:700;
+    color:var(--terracotta-deep);
+    font-family:'Fraunces',serif;
+    font-size:17px;
+    margin-bottom:8px;
+  }
+  .pegadinha .a{font-size:15px;line-height:1.6}
+
+  /* ============== FOOTER ============== */
+  footer{
+    background:var(--navy-deep);
+    color:rgba(245,240,230,.7);
+    padding:50px 0 60px;
+    margin-top:80px;
+    text-align:center;
+  }
+  footer .ft-eyebrow{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    letter-spacing:.3em;
+    color:var(--gold);
+    text-transform:uppercase;
+    margin-bottom:14px;
+  }
+  footer h3{
+    font-family:'Fraunces',serif;
+    color:var(--paper);
+    font-size:28px;
+    margin-bottom:12px;
+  }
+  footer p{font-size:14px;max-width:600px;margin:0 auto}
+
+  /* ============== Inline term ============== */
+  .keyterm{
+    background:var(--highlight);
+    padding:1px 6px;
+    border-radius:2px;
+    font-weight:600;
+    color:var(--navy-deep);
+  }
+
+  /* MOBILE */
+  @media (max-width:680px){
+    .toc ol{columns:1}
+    h1.title{font-size:42px}
+    .wrap{padding:0 20px}
+    header.hero{padding:60px 0 70px}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Geografia · 2º Ano EM · Vestibular</div>
+    <h1 class="title">Espaço <em>Urbano</em><br>e Urbanização</h1>
+    <p class="subtitle">A aula completa: dos conceitos fundamentais à hierarquia das cidades globais, passando por toda a urbanização brasileira, fenômenos microclimáticos e impactos ecossistêmicos.</p>
+    <div class="meta-row">
+      <span><strong>BASE:</strong> Slides do Prof. Dr. Fernando Pinto Ribeiro</span>
+      <span><strong>NÍVEL:</strong> Vestibular avançado (FUVEST · UNICAMP · ENEM)</span>
+      <span><strong>FORMATO:</strong> Aula expositiva profunda</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ===================== ÍNDICE ===================== -->
+<nav class="toc">
+  <h3>Roteiro da Aula</h3>
+  <ol>
+    <li><a href="#visao">Visão geral do tema</a></li>
+    <li><a href="#cap1">Conceitos fundamentais (urbano, cidade, urbanização)</a></li>
+    <li><a href="#cap2">Município, conurbação, metrópole, megacidade</a></li>
+    <li><a href="#cap3">Rede urbana e megalópole</a></li>
+    <li><a href="#cap4">Hierarquia urbana</a></li>
+    <li><a href="#cap5">Cidades Globais</a></li>
+    <li><a href="#cap6">Urbanização Brasileira — as 4 fases</a></li>
+    <li><a href="#cap7">Problemas urbanos contemporâneos</a></li>
+    <li><a href="#cap8">Fenômenos microclimáticos: ilhas de calor</a></li>
+    <li><a href="#cap9">Fenômenos microclimáticos: inversão térmica</a></li>
+    <li><a href="#cap10">Impactos ecossistêmicos: manejo do lixo</a></li>
+    <li><a href="#cap11">Pegadinhas e confusões clássicas</a></li>
+    <li><a href="#cap12">O que mais cai em prova</a></li>
+    <li><a href="#cap13">Vídeos completos no YouTube</a></li>
+    <li><a href="#cap14">Revisão final — mapa mental</a></li>
+  </ol>
+</nav>
+
+<!-- ===================== VISÃO GERAL ===================== -->
+<section id="visao">
+  <div class="chapter-num">Abertura</div>
+  <h2>Visão geral: por que estudar Geografia Urbana?</h2>
+  <p class="section-lead">"A urbanização é um processo global, irreversível e profundamente desigual. Ela não apenas transformou a paisagem da Terra, mas reescreveu a forma como a humanidade vive, produz riquezas e enfrenta os desafios ambientais e sociais do nosso tempo."</p>
+
+  <p>Antes de mergulhar nos conceitos, você precisa entender <strong>por que</strong> esse tema é uma das obsessões dos vestibulares. Pela primeira vez na história humana, <strong>mais de 50% da população mundial vive em cidades</strong>. No Brasil, esse número passa de <strong>85%</strong>. Isso significa que praticamente todos os grandes problemas contemporâneos — desigualdade, mobilidade, mudanças climáticas, pandemias, segurança alimentar, política — passam pelo espaço urbano.</p>
+
+  <p>Geografia Urbana estuda <strong>como o homem se fixa, se organiza e se relaciona dentro do espaço da cidade</strong>, e como esse espaço se conecta a outros espaços urbanos formando uma rede. Quando dominamos esse tema, conseguimos explicar tanto por que existe uma favela ao lado de um condomínio de luxo quanto por que São Paulo tem inversão térmica em julho.</p>
+
+  <div class="box exam">
+    <span class="tag">Por que cai tanto?</span>
+    <p>O tema cruza com <strong>História</strong> (industrialização, êxodo rural, ditadura), <strong>Sociologia</strong> (segregação, classes), <strong>Biologia/Ecologia</strong> (ilhas de calor, lixo), <strong>Economia</strong> (especulação imobiliária, divisão do trabalho) e <strong>Atualidades</strong> (gentrificação, megacidades). É um tema "guarda-chuva" — perfeito para o ENEM e para vestibulares interdisciplinares como UNICAMP e UFRJ.</p>
+  </div>
+
+  <h3>Os três grandes blocos da aula</h3>
+  <div class="diagram">
+    <svg viewBox="0 0 700 220" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#1e3a52"/><stop offset="1" stop-color="#122538"/></linearGradient>
+        <linearGradient id="g2" x1="0" x2="1"><stop offset="0" stop-color="#b85042"/><stop offset="1" stop-color="#8a3a30"/></linearGradient>
+        <linearGradient id="g3" x1="0" x2="1"><stop offset="0" stop-color="#4a5d3a"/><stop offset="1" stop-color="#3a4a2c"/></linearGradient>
+      </defs>
+      <rect x="20" y="40" width="200" height="140" rx="6" fill="url(#g1)"/>
+      <rect x="250" y="40" width="200" height="140" rx="6" fill="url(#g2)"/>
+      <rect x="480" y="40" width="200" height="140" rx="6" fill="url(#g3)"/>
+      <text x="120" y="80" text-anchor="middle" fill="#f5f0e6" font-family="Fraunces,serif" font-size="18" font-weight="700">BLOCO 1</text>
+      <text x="120" y="105" text-anchor="middle" fill="#c89849" font-family="Inter" font-size="13" font-weight="600">CONCEITUAL</text>
+      <text x="120" y="135" text-anchor="middle" fill="#f5f0e6" font-family="Inter" font-size="12">Definições, hierarquia,</text>
+      <text x="120" y="152" text-anchor="middle" fill="#f5f0e6" font-family="Inter" font-size="12">cidades globais</text>
+      <text x="350" y="80" text-anchor="middle" fill="#fff" font-family="Fraunces,serif" font-size="18" font-weight="700">BLOCO 2</text>
+      <text x="350" y="105" text-anchor="middle" fill="#fff4d6" font-family="Inter" font-size="13" font-weight="600">HISTÓRICO</text>
+      <text x="350" y="135" text-anchor="middle" fill="#fff" font-family="Inter" font-size="12">Urbanização brasileira</text>
+      <text x="350" y="152" text-anchor="middle" fill="#fff" font-family="Inter" font-size="12">e seus problemas</text>
+      <text x="580" y="80" text-anchor="middle" fill="#fff" font-family="Fraunces,serif" font-size="18" font-weight="700">BLOCO 3</text>
+      <text x="580" y="105" text-anchor="middle" fill="#fff4d6" font-family="Inter" font-size="13" font-weight="600">AMBIENTAL</text>
+      <text x="580" y="135" text-anchor="middle" fill="#fff" font-family="Inter" font-size="12">Microclima e</text>
+      <text x="580" y="152" text-anchor="middle" fill="#fff" font-family="Inter" font-size="12">resíduos urbanos</text>
+    </svg>
+    <div class="diagram-caption">Os três blocos temáticos que você precisa dominar</div>
+  </div>
+</section>
+
+<!-- ===================== CAPÍTULO 1: CONCEITOS ===================== -->
+<section id="cap1">
+  <div class="chapter-num">Capítulo 01 · Bloco Conceitual</div>
+  <h2>O tripé conceitual: Urbano, Cidade e Urbanização</h2>
+  <p class="section-lead">Três palavras que parecem sinônimos, mas <strong>não são</strong>. Confundi-las é o erro mais comum no vestibular. Vamos separar uma a uma.</p>
+
+  <p>Os slides abrem com uma definição fundamental que você precisa decorar e entender. Veja a comparação:</p>
+
+  <div class="concept-grid">
+    <div class="concept">
+      <div class="label">Conceito 01</div>
+      <div class="term">Urbano</div>
+      <p><strong>É um fenômeno abstrato e geral</strong>, <em>não palpável</em>. Não é um lugar — é o <strong>conjunto de relações</strong> (econômicas, sociais, culturais) que se exercem dentro de uma cidade. Você não pode "tocar" o urbano; você vive nele.</p>
+    </div>
+    <div class="concept">
+      <div class="label">Conceito 02</div>
+      <div class="term">Cidade</div>
+      <p>É a <strong>materialização física</strong> do urbano. Pressupõe <strong>aglomeração de pessoas</strong> exercendo majoritariamente <strong>atividades secundárias (indústria) e terciárias (comércio e serviços)</strong>. É o palco onde o "urbano" acontece.</p>
+    </div>
+    <div class="concept">
+      <div class="label">Conceito 03</div>
+      <div class="term">Urbanização</div>
+      <p>É o <strong>processo</strong>: o crescimento da população que vive em cidades em <strong>relação à</strong> população rural. Também envolve a difusão dos <strong>valores e modos de vida</strong> urbanos para áreas antes rurais.</p>
+    </div>
+  </div>
+
+  <h3>Por que a distinção importa tanto?</h3>
+  <p>Se eu pergunto "<em>o que é urbanização?</em>" e você responde "<em>são as cidades</em>", você errou. Cidade é um <strong>objeto material</strong>; urbanização é um <strong>processo dinâmico, percentual, comparativo</strong>. É a razão entre quem vive na cidade e quem vive no campo, mudando ao longo do tempo.</p>
+
+  <div class="scheme">
+<b>ESQUEMA MENTAL — TRÍADE CONCEITUAL</b>
+
+URBANO ........ é uma <b>RELAÇÃO</b> (abstrato)
+   |
+   v
+CIDADE ........ é o <b>LUGAR</b> onde a relação ocorre (material)
+   |
+   v
+URBANIZAÇÃO .. é o <b>PROCESSO</b> que produz e expande a cidade (dinâmico)
+  </div>
+
+  <div class="box complement">
+    <span class="tag">Complemento para melhor compreensão</span>
+    <p>O segundo slide deck reforça que a urbanização tem <strong>três dimensões estruturais</strong>: <strong>(1) Expansão Física</strong> — a mancha urbana cresce e novas infraestruturas surgem; <strong>(2) Multiplicação Econômica</strong> — atividades primárias dão lugar à indústria e a serviços especializados; <strong>(3) Difusão Cultural</strong> — modos de vida, valores, tecnologia e consumo urbanos se espalham, inclusive para zonas rurais (gente que mora no campo, mas vê Netflix e usa iFood já é "urbanizada culturalmente").</p>
+  </div>
+
+  <div class="box warning">
+    <span class="tag">Pegadinha clássica</span>
+    <p>Um país pode ter <strong>alta taxa de urbanização</strong> e, mesmo assim, ter <strong>poucas cidades</strong> — basta que essas poucas cidades concentrem muita gente (caso do Brasil, em que metrópoles concentram populações enormes). Já um país pode ter <strong>muitas cidades pequenas</strong> e taxa de urbanização <strong>moderada</strong>. Não confunda <em>número de cidades</em> com <em>grau de urbanização</em>.</p>
+  </div>
+</section>
+
+<!-- ===================== CAPÍTULO 2: MUNICÍPIO/CONURBAÇÃO/METRÓPOLE ===================== -->
+<section id="cap2">
+  <div class="chapter-num">Capítulo 02 · Bloco Conceitual</div>
+  <h2>Município, conurbação, metrópole e megacidade</h2>
+  <p class="section-lead">Agora vamos escalar. Saímos da escala da palavra "cidade" e subimos até as monstruosidades de 10 milhões de habitantes. Cada nome representa <strong>uma escala diferente</strong> e tem critérios precisos.</p>
+
+  <h3>Município — a menor unidade administrativa</h3>
+  <p>O município é a <strong>menor unidade político-administrativa do Brasil</strong>. É um território delimitado, com <strong>prefeitura e câmara de vereadores</strong>, que pode conter:</p>
+  <ul class="clean">
+    <li><strong>Zona urbana</strong> → onde fica a cidade propriamente dita;</li>
+    <li><strong>Zona rural</strong> → onde estão atividades agropecuárias e extrativas.</li>
+  </ul>
+  <p>Por isso, todo município tem <strong>pelo menos uma cidade</strong> (a sede), mas tem também áreas rurais. Município ≠ cidade; <strong>município é o "envelope" administrativo, cidade é o conteúdo urbano</strong>.</p>
+
+  <h3>Conurbação — quando as fronteiras somem</h3>
+  <p>Conurbação é a <strong>junção físico-territorial</strong> de cidades vizinhas, resultante da <strong>expansão horizontal</strong> das infraestruturas e loteamentos. As cidades crescem para os lados, encontram-se e <strong>fundem suas manchas urbanas</strong>, embora continuem sendo municípios distintos administrativamente.</p>
+
+  <div class="diagram">
+    <svg viewBox="0 0 700 200" xmlns="http://www.w3.org/2000/svg">
+      <text x="350" y="22" text-anchor="middle" font-family="Fraunces,serif" font-size="16" font-weight="700" fill="#1e3a52">Processo de conurbação</text>
+      <!-- TEMPO 1 -->
+      <text x="100" y="50" text-anchor="middle" font-family="JetBrains Mono" font-size="11" fill="#b85042" font-weight="600">TEMPO 1 — ISOLAMENTO</text>
+      <circle cx="65" cy="115" r="28" fill="#1e3a52"/>
+      <circle cx="135" cy="115" r="28" fill="#1e3a52"/>
+      <text x="65" y="118" text-anchor="middle" fill="#fff" font-size="10" font-family="Inter">Cid A</text>
+      <text x="135" y="118" text-anchor="middle" fill="#fff" font-size="10" font-family="Inter">Cid B</text>
+      <text x="100" y="170" text-anchor="middle" font-family="Inter" font-size="11" fill="#5a4a38">Cidades separadas</text>
+      <!-- TEMPO 2 -->
+      <text x="350" y="50" text-anchor="middle" font-family="JetBrains Mono" font-size="11" fill="#b85042" font-weight="600">TEMPO 2 — EXPANSÃO</text>
+      <circle cx="305" cy="115" r="40" fill="#8a3a30" opacity=".85"/>
+      <circle cx="395" cy="115" r="40" fill="#8a3a30" opacity=".85"/>
+      <text x="305" y="118" text-anchor="middle" fill="#fff" font-size="10" font-family="Inter">Cid A</text>
+      <text x="395" y="118" text-anchor="middle" fill="#fff" font-size="10" font-family="Inter">Cid B</text>
+      <text x="350" y="170" text-anchor="middle" font-family="Inter" font-size="11" fill="#5a4a38">Crescem e quase se tocam</text>
+      <!-- TEMPO 3 -->
+      <text x="600" y="50" text-anchor="middle" font-family="JetBrains Mono" font-size="11" fill="#b85042" font-weight="600">TEMPO 3 — FUSÃO</text>
+      <ellipse cx="600" cy="115" rx="80" ry="40" fill="#b85042"/>
+      <text x="565" y="118" text-anchor="middle" fill="#fff" font-size="10" font-family="Inter">Cid A</text>
+      <text x="635" y="118" text-anchor="middle" fill="#fff" font-size="10" font-family="Inter">Cid B</text>
+      <text x="600" y="170" text-anchor="middle" font-family="Inter" font-size="11" fill="#5a4a38">Manchas urbanas fundidas</text>
+    </svg>
+    <div class="diagram-caption">A conurbação é a "soldagem" física de cidades vizinhas — base da formação metropolitana</div>
+  </div>
+
+  <p><strong>Exemplo clássico:</strong> São Paulo e seus vizinhos (Guarulhos, Osasco, Santo André, São Bernardo, Diadema...). Cada um é um município com prefeito próprio, mas <strong>visualmente</strong>, do alto, é uma única mancha urbana contínua.</p>
+
+  <h3>Metrópole — o centro magnético</h3>
+  <p>Conceitualmente, uma metrópole é uma <strong>área urbana formada por uma ou mais cidades</strong> ligadas entre si <strong>fisicamente</strong> (conurbação) ou <strong>através de fluxos</strong> de pessoas, mercadorias e serviços, e que assumem <strong>importante posição na rede urbana</strong>.</p>
+
+  <p>A metrópole não é só "uma cidade grande" — é um <strong>centro de comando</strong>: concentra universidades, sedes corporativas, hospitais de alta complexidade, centros financeiros, mídias. Por isso atrai um fenômeno chamado <strong>movimento pendular</strong>: milhares de pessoas saem das cidades vizinhas todos os dias para trabalhar, estudar ou consumir nela e voltam à noite.</p>
+
+  <div class="box exam">
+    <span class="tag">Atenção vestibular</span>
+    <p><strong>Movimento pendular</strong> é tema certo em prova. Cobra-se a definição (deslocamento diário casa↔trabalho/estudo entre municípios) e suas consequências (saturação do transporte, quilômetros perdidos, qualidade de vida pior nas periferias).</p>
+  </div>
+
+  <h3>Megacidade — o gigantismo urbano</h3>
+  <p>Megacidade é um <strong>aglomerado urbano formado por um conjunto de cidades conurbadas, cuja população supere 10 milhões de habitantes</strong>. O critério é <strong>puramente quantitativo</strong>.</p>
+  <p><strong>Exemplos no mundo:</strong> Tóquio, Cidade do México, Mumbai, Xangai, Delhi. <strong>No Brasil:</strong> a Grande São Paulo (mais de 21 milhões) é a única classificada como megacidade.</p>
+
+  <div class="box warning">
+    <span class="tag">O lado da crise</span>
+    <p>Como aponta o segundo deck: as megacidades têm <strong>"o lado da potência"</strong> (riqueza, inovação, oportunidades) e <strong>"o lado da crise"</strong> (congestionamentos extremos, poluição, desigualdade abissal, favelização). Toda megacidade contemporânea convive com essas duas faces ao mesmo tempo.</p>
+  </div>
+</section>
+
+<!-- ===================== CAPÍTULO 3: REDE URBANA E MEGALÓPOLE ===================== -->
+<section id="cap3">
+  <div class="chapter-num">Capítulo 03 · Bloco Conceitual</div>
+  <h2>Rede urbana e megalópole</h2>
+  <p class="section-lead">Nenhuma cidade é uma ilha. Toda cidade conversa com outras — e essa "conversa" tem geografia, hierarquia e direção.</p>
+
+  <h3>O que é uma rede urbana?</h3>
+  <p>A urbanização <strong>pressupõe</strong> uma rede urbana. Onde diferentes cidades estabelecem <strong>fluxos constantes entre si</strong> — fluxos de:</p>
+  <ul class="clean">
+    <li><strong>Pessoas</strong> (migração, turismo, movimento pendular)</li>
+    <li><strong>Mercadorias</strong> (logística, comércio)</li>
+    <li><strong>Capitais</strong> (investimentos, finanças)</li>
+    <li><strong>Informações</strong> (mídia, internet, dados)</li>
+    <li><strong>Serviços</strong> (saúde, educação, comércio especializado)</li>
+  </ul>
+
+  <p>Imagine um mapa: as <strong>cidades são os pontos</strong>, e os <strong>fluxos são as linhas</strong> que as ligam. Essas linhas, juntas, formam uma <strong>teia</strong> — a rede urbana. E nessa teia, nem todas as cidades têm o mesmo peso. Algumas comandam, outras obedecem. Esse "peso" é definido pela <strong>função que cada cidade exerce na divisão territorial do trabalho</strong>.</p>
+
+  <div class="scheme">
+<b>REDE URBANA = PONTOS + LINHAS</b>
+
+       (Cidade Global)
+            *
+          /  \
+         /    \
+        / fluxos\
+       *--------*    (Metrópoles regionais)
+      / \      / \
+     /   \    /   \
+    *     *  *     *  (Centros sub-regionais)
+   / \   / \/ \   / \
+  *   * *  ** *  *   * (Cidades pequenas)
+  </div>
+
+  <h3>Megalópole — a rede urbana suprema</h3>
+  <p>Megalópole é a <strong>expressão de uma rede urbana</strong> de grande adensamento demográfico, polarizada por <strong>grandes metrópoles conurbadas ou conectadas por fluxos extremamente intensos</strong>. Apresenta <strong>elevada integração</strong>, modernização e possui uma <strong>escala regional</strong>.</p>
+
+  <div class="box complement">
+    <span class="tag">Complemento para melhor compreensão</span>
+    <p><strong>Megalópole ≠ megacidade!</strong> Essa é a confusão mais cobrada em vestibular.<br>
+    • <strong>Megacidade</strong>: <em>uma única</em> aglomeração urbana com mais de 10 milhões de habitantes (pode ou não ser global). Ex.: Cidade do México.<br>
+    • <strong>Megalópole</strong>: uma <em>grande região</em> formada pela <strong>conurbação ou conexão funcional</strong> de várias metrópoles. Ex.: o corredor <strong>BosWash</strong> nos EUA (Boston → Nova York → Washington D.C.), que conecta várias metrópoles em uma única região megalopolitana.</p>
+  </div>
+
+  <p>No Brasil, fala-se de uma <strong>megalópole em formação</strong> entre <strong>São Paulo e Rio de Janeiro</strong>, ligando-se também a Campinas, Santos e Belo Horizonte por meio de fluxos intensos de mercadorias, pessoas e serviços ao longo das principais rodovias.</p>
+
+  <h3>Cidades médias — as novas estrelas</h3>
+  <p>Os slides destacam que as <strong>cidades médias</strong> (entre 100 mil e 500 mil habitantes, aproximadamente) substituíram as grandes metrópoles como <strong>foco principal de migração</strong> nas últimas décadas. Por quê?</p>
+  <ul class="clean">
+    <li>Custo de vida menor;</li>
+    <li>Menos violência e congestionamento;</li>
+    <li>Oferta crescente de serviços qualificados (universidades, hospitais);</li>
+    <li>Polos de atração regional (são "mini-metrópoles" para sua microrregião).</li>
+  </ul>
+  <p><strong>Exemplos brasileiros:</strong> Ribeirão Preto (SP), Londrina (PR), Juiz de Fora (MG), Caxias do Sul (RS), Feira de Santana (BA).</p>
+</section>
+
+<!-- ===================== CAPÍTULO 4: HIERARQUIA URBANA ===================== -->
+<section id="cap4">
+  <div class="chapter-num">Capítulo 04 · Bloco Conceitual</div>
+  <h2>Hierarquia urbana</h2>
+  <p class="section-lead">Toda cidade ocupa um "andar" diferente da pirâmide do poder. Algumas mandam em poucas vizinhas; outras, no mundo inteiro.</p>
+
+  <p>Cada cidade possui uma <strong>hierarquia</strong> — um grau maior ou menor de importância, definido por seu <strong>grau de influência sobre outras cidades</strong>. Quanto mais funções uma cidade tem, mais cidades dependem dela e mais alto ela está na pirâmide.</p>
+
+  <h3>Os critérios que definem a hierarquia</h3>
+  <p>Os slides listam <strong>sete critérios</strong> que você deve memorizar:</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th style="width:8%">#</th><th>Critério</th><th>O que significa na prática</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>a</strong></td><td>Dinamismo, concentração e diversidade de atividades econômicas</td><td>Cidades com indústria, comércio forte e setor de serviços avançado.</td></tr>
+        <tr><td><strong>b</strong></td><td>Concentração demográfica</td><td>Quantos habitantes a cidade reúne — e quantos atrai.</td></tr>
+        <tr><td><strong>c</strong></td><td>Oferta de equipamentos públicos</td><td>Hospitais, universidades, aeroportos, museus, instituições culturais.</td></tr>
+        <tr><td><strong>d</strong></td><td>Oferta de mão-de-obra qualificada e tecnologia</td><td>Centros de pesquisa, polos de tecnologia, capital humano.</td></tr>
+        <tr><td><strong>e</strong></td><td>Instituições políticas em geral</td><td>Sede de governo, tribunais, agências reguladoras.</td></tr>
+        <tr><td><strong>f</strong></td><td>Vínculo com fluxos internacionais</td><td>Conexões com aeroportos globais, sedes de multinacionais, bolsas de valores.</td></tr>
+        <tr><td><strong>g</strong></td><td>Sede das corporações de mídia</td><td>Concentra as principais redes de televisão, jornais, plataformas digitais.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>A pirâmide hierárquica brasileira</h3>
+  <p>Com base no estudo <strong>REGIC</strong> (Região de Influência das Cidades, do IBGE), a hierarquia urbana brasileira tem <strong>seis níveis</strong>:</p>
+
+  <div class="pyramid">
+    <div class="pyr-row pyr-1">METRÓPOLE GLOBAL <small>São Paulo, Rio de Janeiro</small></div>
+    <div class="pyr-row pyr-2">METRÓPOLE NACIONAL <small>Porto Alegre, Curitiba, Belo Horizonte, Salvador, Recife, Fortaleza, Brasília</small></div>
+    <div class="pyr-row pyr-3">METRÓPOLE REGIONAL <small>Belém, Goiânia, Campinas, Manaus, Maceió, Florianópolis, etc.</small></div>
+    <div class="pyr-row pyr-4">CENTRO REGIONAL <small>São Luís, Porto Velho, Rio Branco, Cuiabá, Londrina, Ribeirão Preto</small></div>
+    <div class="pyr-row pyr-5">CENTRO SUB-REGIONAL <small>Cidades médias com influência sobre microrregiões</small></div>
+    <div class="pyr-row pyr-6">CENTRO SUB-REGIONAL 2 <small>Cidades pequenas que atendem demandas locais</small></div>
+  </div>
+
+  <div class="box exam">
+    <span class="tag">Atenção vestibular</span>
+    <p>Saiba identificar <strong>pelo menos 2 cidades</strong> de cada nível. As bancas adoram dar uma cidade e perguntar sua classificação. <strong>São Paulo e Rio</strong> são as <strong>únicas</strong> metrópoles globais brasileiras. <strong>Brasília</strong> é metrópole <strong>nacional</strong> (e não global, apesar do peso político).</p>
+  </div>
+</section>
+
+<!-- ===================== CAPÍTULO 5: CIDADES GLOBAIS ===================== -->
+<section id="cap5">
+  <div class="chapter-num">Capítulo 05 · Bloco Conceitual</div>
+  <h2>Cidades Globais — o topo da cadeia</h2>
+  <p class="section-lead">No mundo globalizado, algumas cidades não respondem mais a seus próprios países: comandam o planeta inteiro.</p>
+
+  <p>Segundo a definição direta do slide: <strong>"Cidades globais são cidades do topo da hierarquia urbana global. Constituem os pontos de irradiação dos fluxos internacionais que se direcionam por cada país e integram uma estrutura de comando econômico em âmbito mundial."</strong></p>
+
+  <h3>O que faz uma cidade ser global?</h3>
+  <ol class="clean">
+    <li><strong>Concentração de capital financeiro</strong> — sedes de bancos internacionais, bolsas de valores relevantes (NYSE, LSE, Nikkei).</li>
+    <li><strong>Sedes de empresas transnacionais</strong> — grandes corporações que operam em vários países.</li>
+    <li><strong>Polo de inovação tecnológica</strong> — Silicon Valley (San Francisco), polos de IA, biotecnologia.</li>
+    <li><strong>Conectividade aérea e digital extrema</strong> — hubs internacionais, infraestrutura de dados.</li>
+    <li><strong>Influência cultural e midiática global</strong> — produzem moda, cinema, padrões estéticos.</li>
+    <li><strong>Diversidade cosmopolita</strong> — populações multiétnicas, várias línguas convivendo.</li>
+  </ol>
+
+  <h3>Cidades globais clássicas</h3>
+  <div class="concept-grid">
+    <div class="concept">
+      <div class="label">Tier 1 (Alpha++)</div>
+      <div class="term">Nova York · Londres</div>
+      <p>Os dois centros financeiros e culturais mais influentes do mundo. Comandam Wall Street e a City.</p>
+    </div>
+    <div class="concept">
+      <div class="label">Tier 1 (Alpha+)</div>
+      <div class="term">Tóquio · Paris · Hong Kong · Xangai · Pequim · Singapura</div>
+      <p>Centros essenciais do sistema-mundo, com poder econômico e diplomático.</p>
+    </div>
+    <div class="concept">
+      <div class="label">Brasil (Alpha-)</div>
+      <div class="term">São Paulo</div>
+      <p>Única cidade brasileira na categoria global. Sede da maior bolsa da América Latina (B3) e centro corporativo do país.</p>
+    </div>
+  </div>
+
+  <div class="box complement">
+    <span class="tag">Complemento para melhor compreensão</span>
+    <p>A classificação mais usada academicamente é a do <strong>GaWC</strong> (<em>Globalization and World Cities Research Network</em>), que divide as cidades em níveis: Alpha++, Alpha+, Alpha, Alpha-, Beta, Gama. <strong>Rio de Janeiro</strong>, por exemplo, costuma aparecer como <strong>Beta</strong> — globalmente relevante (turismo, eventos, sedes de empresas), mas abaixo de São Paulo. O slide brasileiro usa "Metrópole Global" para São Paulo e Rio, mas internacionalmente apenas SP entra na lista das cidades globais propriamente ditas.</p>
+  </div>
+
+  <h3>O paradoxo das cidades globais</h3>
+  <p>O segundo deck traz uma reflexão importante: a globalização <strong>fragmentou a produção</strong>, mas <strong>concentrou o comando</strong>. Hoje uma camiseta pode ser desenhada em Nova York, ter o tecido produzido na Índia, ser costurada em Bangladesh e vendida em São Paulo — mas as <strong>decisões estratégicas</strong> sobre todo esse processo são tomadas em poucas cidades-globais. Por isso elas funcionam como <strong>"nós" estratégicos</strong> da economia mundial.</p>
+</section>
+
+<!-- ===================== CAPÍTULO 6: URBANIZAÇÃO BRASILEIRA ===================== -->
+<section id="cap6">
+  <div class="chapter-num">Capítulo 06 · Bloco Histórico</div>
+  <h2>Urbanização Brasileira — as quatro fases</h2>
+  <p class="section-lead">A história da urbanização brasileira é uma história de explosões, desigualdades e migrações em massa. Os slides dividem em quatro fases — e <strong>cada uma cai em prova</strong>.</p>
+
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-period">1500 — 1822 · COLÔNIA E IMPÉRIO INICIAL</div>
+      <div class="tl-title">Brasil rural, vilarejos desintegrados</div>
+      <p>Cidades pequenas, sem comunicação significativa entre si, voltadas para fora — eram <strong>nós administrativos e portuários</strong>, ligadas mais à Metrópole portuguesa do que entre si. Eram pontos de exportação (Salvador, Recife, Olinda, Rio de Janeiro). O Brasil era um <strong>arquipélago urbano</strong>: ilhas de cidade num mar de campo.</p>
+      <ul class="clean">
+        <li><strong>Predomínio rural absoluto</strong></li>
+        <li>Falta de integração entre cidades</li>
+        <li>Função portuária e administrativa restrita</li>
+      </ul>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-period">1822 — 1940 · IMPULSO INICIAL</div>
+      <div class="tl-title">O café como motor da primeira urbanização</div>
+      <p>Início da formação de um <strong>polo urbano relativamente dinâmico</strong>, baseado na <strong>economia cafeeira</strong> ao Sul de Minas, no interior de São Paulo e no Rio de Janeiro. O café gerou uma cadeia: <strong>acúmulo de capital → nova infraestrutura (ferrovias, portos, bancos) → mão de obra (imigrantes) → mercado interno robusto</strong>. É a base para a explosão do século XX.</p>
+      <ul class="clean">
+        <li>Construção de ferrovias para escoamento</li>
+        <li>Imigração europeia (italianos, sobretudo) → primeiros bairros operários</li>
+        <li>Início da indústria nacional substitutiva</li>
+      </ul>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-period">1940 — 1980 · INVERSÃO RURAL-URBANA</div>
+      <div class="tl-title">A grande transformação</div>
+      <p>Esta é <strong>a fase mais cobrada em vestibular</strong>. Em 1940, apenas <strong>27%</strong> dos brasileiros viviam em cidades; em 1980, esse número saltou para <strong>69%</strong>. Em 40 anos, o Brasil deixou de ser um país rural e tornou-se urbano. Por quê?</p>
+      <h4>Causas (forças de repulsão e atração)</h4>
+      <ul class="clean">
+        <li><strong>No campo (REPULSÃO):</strong> mecanização agrícola → menos empregos; concentração fundiária extrema; relações arcaicas de trabalho; baixos salários; ausência de serviços básicos (saúde, educação).</li>
+        <li><strong>Nas cidades (ATRAÇÃO):</strong> surgimento da indústria, expansão do setor terciário, expectativa de melhor salário, escolas, hospitais, "promessa de mobilidade social".</li>
+      </ul>
+      <h4>Consequências</h4>
+      <ul class="clean">
+        <li><strong>Explosão demográfica</strong> (alto crescimento vegetativo).</li>
+        <li>Concentração nos eixos industriais — <strong>São Paulo, Rio, ABC paulista</strong> e cidades da costa atlântica.</li>
+        <li><strong>Surgimento das metrópoles</strong>: cidades com mais de 1 milhão de habitantes (fenômeno da <strong>metropolização</strong>).</li>
+        <li>Criação das primeiras <strong>Regiões Metropolitanas por legislação federal</strong> (1973).</li>
+        <li>Formação da <strong>"cidade ilegal"</strong>: favelas, loteamentos irregulares.</li>
+        <li><strong>Especulação imobiliária</strong> (aprofundamos abaixo).</li>
+      </ul>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-period">1980 — Presente · BRASIL URBANO</div>
+      <div class="tl-title">Consolidação e novos problemas</div>
+      <p>Hoje o Brasil tem <strong>cerca de 85% de população urbana</strong>. Mas urbanizar não significa resolver: o país consolidou uma rede urbana e, junto, <strong>intensificou os problemas urbanos</strong>.</p>
+      <ul class="clean">
+        <li><strong>Violência, criminalidade, poluição, exclusão, congestionamentos.</strong></li>
+        <li>Tendência de <strong>gentrificação</strong> (próximo capítulo).</li>
+        <li>Surgimento de grandes empreendimentos para classes altas: <strong>Edge Cities</strong> (loteamentos no entorno) e <strong>condomínios murados</strong>.</li>
+        <li><strong>Auto-segregação socioespacial</strong>: as elites se "encastelam" em condomínios fechados.</li>
+        <li><strong>Desconcentração territorial</strong>: a urbanização, antes concentrada na costa atlântica, dispersa para o interior — Centro-Oeste (agronegócio), interior do Nordeste e do Sul.</li>
+        <li><strong>Cidades médias substituem grandes metrópoles</strong> como destino principal de migração.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="box exam">
+    <span class="tag">Macete dos números</span>
+    <p>Decore esta sequência: <strong>1940 → 27% urbanos</strong>; <strong>1980 → 69% urbanos</strong>; <strong>hoje → ~85% urbanos</strong>. Esses três números mostram a velocidade da urbanização brasileira (em apenas 40 anos pulamos quase 50 pontos percentuais — um dos processos mais rápidos do mundo).</p>
+  </div>
+
+  <div class="box complement">
+    <span class="tag">Complemento para melhor compreensão</span>
+    <p>O período <strong>1956–1961</strong> (governo <strong>Juscelino Kubitschek</strong>) foi decisivo: o <strong>Plano de Metas</strong> ("50 anos em 5"), a <strong>indústria automobilística</strong> implantada no ABC, a <strong>construção de Brasília</strong> (transferindo o eixo de poder para o interior) e a abertura de rodovias (Belém–Brasília) <strong>aceleraram brutalmente</strong> tanto a industrialização quanto o êxodo rural. A famosa imagem do nordestino chegando a São Paulo de "pau-de-arara" é desse período.</p>
+  </div>
+</section>
+
+<!-- ===================== CAPÍTULO 7: PROBLEMAS URBANOS ===================== -->
+<section id="cap7">
+  <div class="chapter-num">Capítulo 07 · Bloco Histórico-Social</div>
+  <h2>Problemas urbanos contemporâneos</h2>
+  <p class="section-lead">A urbanização brasileira foi rápida e desigual. Resultado: nasceram, dentro de uma mesma cidade, <strong>duas cidades</strong> — uma formal e legal; outra ilegal e excluída.</p>
+
+  <h3>1) A Cidade Dual</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>A Cidade Formal</th><th>A Cidade Ilegal</th></tr></thead>
+      <tbody>
+        <tr><td>Bairros planejados</td><td>Favelas e loteamentos clandestinos</td></tr>
+        <tr><td>Infraestrutura completa (saneamento, asfalto, iluminação)</td><td>Ocupação de áreas de risco (encostas, várzeas)</td></tr>
+        <tr><td>Alta valorização imobiliária</td><td>Falta de habitação digna e baixos salários</td></tr>
+        <tr><td>Ampla oferta de serviços públicos</td><td>Ausência ou precariedade do Estado</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>2) Especulação imobiliária</h3>
+  <p>Definição direta dos slides: <strong>"não uso do imóvel na expectativa de possível valorização do mesmo"</strong>; ou ainda, <strong>"precificar um imóvel acima do valor de mercado"</strong>.</p>
+  <p>Na prática: terrenos vazios em áreas centrais que poderiam abrigar moradia <strong>são deixados vagos</strong> propositalmente, esperando que a infraestrutura pública (metrô, ruas, parques) seja construída ao redor. Quando isso acontece, o terreno multiplica de valor — e o dono lucra <strong>sem produzir nada</strong>. A consequência é cruel: <strong>as áreas centrais ficam sub-ocupadas</strong> enquanto a população pobre é empurrada cada vez mais para longe (periferias).</p>
+
+  <h3>3) Gentrificação</h3>
+  <p>Tendência marcante do Brasil pós-1980: a <strong>alta valorização da terra urbana</strong> em bairros antes populares e a consequente <strong>expulsão das populações mais pobres</strong>. Acontece em três passos:</p>
+  <ol class="clean">
+    <li><strong>Especulação:</strong> investidores compram lotes baratos em bairros degradados, esperando valorização.</li>
+    <li><strong>Reformas:</strong> chegam novos investimentos, restauram-se prédios históricos, abrem-se cafés, galerias, lojas chiques.</li>
+    <li><strong>Expulsão:</strong> aluguel e custo de vida disparam; moradores antigos não conseguem mais pagar e são <strong>obrigados a sair</strong>. O bairro vira um espaço para classes média e alta.</li>
+  </ol>
+  <p><strong>Exemplos brasileiros:</strong> Vila Madalena e parte da Vila Buarque (SP), Pelourinho (Salvador), Lapa (Rio).</p>
+
+  <h3>4) Auto-segregação socioespacial</h3>
+  <p>Diferentemente da segregação clássica (em que o Estado ou o mercado expulsa os pobres), a <strong>auto-segregação</strong> é praticada pelas <strong>classes altas</strong>, que <strong>voluntariamente se isolam</strong> em condomínios murados, com muros altos, câmeras, segurança privada, lazer interno completo. Esse modelo importa a estética das <strong>Edge Cities norte-americanas</strong> (loteamentos de entorno dos grandes centros). Resultado: a cidade fica <strong>fragmentada em ilhas</strong> que não se conversam.</p>
+
+  <div class="diagram">
+    <svg viewBox="0 0 700 200" xmlns="http://www.w3.org/2000/svg">
+      <text x="350" y="22" text-anchor="middle" font-family="Fraunces,serif" font-size="16" font-weight="700" fill="#1e3a52">O Abismo Socioespacial</text>
+      <!-- Centro -->
+      <rect x="50" y="60" width="220" height="110" rx="6" fill="#1e3a52"/>
+      <text x="160" y="90" text-anchor="middle" fill="#c89849" font-family="Inter" font-size="14" font-weight="700">CENTRO EXPANDIDO</text>
+      <text x="160" y="115" text-anchor="middle" fill="#fff" font-family="Inter" font-size="11">Alta renda</text>
+      <text x="160" y="132" text-anchor="middle" fill="#fff" font-family="Inter" font-size="11">Infraestrutura completa</text>
+      <text x="160" y="149" text-anchor="middle" fill="#fff" font-family="Inter" font-size="11">Serviços de ponta</text>
+      <!-- Seta -->
+      <path d="M 290 115 L 410 115" stroke="#b85042" stroke-width="6" marker-end="url(#arrow)"/>
+      <defs>
+        <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+          <polygon points="0 0, 10 3, 0 6" fill="#b85042"/>
+        </marker>
+      </defs>
+      <text x="350" y="105" text-anchor="middle" fill="#b85042" font-family="JetBrains Mono" font-size="11" font-weight="700">ABISMO</text>
+      <!-- Periferia -->
+      <rect x="430" y="60" width="220" height="110" rx="6" fill="#8a3a30"/>
+      <text x="540" y="90" text-anchor="middle" fill="#fff4d6" font-family="Inter" font-size="14" font-weight="700">PERIFERIAS</text>
+      <text x="540" y="115" text-anchor="middle" fill="#fff" font-family="Inter" font-size="11">Áreas distantes/precárias</text>
+      <text x="540" y="132" text-anchor="middle" fill="#fff" font-family="Inter" font-size="11">Baixa renda</text>
+      <text x="540" y="149" text-anchor="middle" fill="#fff" font-family="Inter" font-size="11">Déficit de serviços</text>
+    </svg>
+    <div class="diagram-caption">A separação social no espaço urbano reflete e amplifica as desigualdades</div>
+  </div>
+
+  <h3>5) Mobilidade urbana — o colapso diário</h3>
+  <p>A consequência prática da segregação: pessoas moram longe e trabalham perto do centro. O modelo <strong>rodoviarista</strong> (excesso de carros, transporte público insuficiente) gera o <strong>movimento pendular</strong> em escala dramática. Em São Paulo, o paulistano médio perde <strong>mais de 3 horas por dia</strong> no deslocamento — uma vida inteira jogada nos engarrafamentos.</p>
+</section>
+
+<!-- ===================== CAPÍTULO 8: ILHAS DE CALOR ===================== -->
+<section id="cap8">
+  <div class="chapter-num">Capítulo 08 · Bloco Ambiental</div>
+  <h2>Fenômenos microclimáticos: ilhas de calor</h2>
+  <p class="section-lead">Por que o termômetro do centro de São Paulo marca 35 °C enquanto o do bairro arborizado da serra registra 28 °C ao mesmo tempo? A resposta tem física — e geografia.</p>
+
+  <h3>O conceito</h3>
+  <p>Os centros urbanos costumam apresentar <strong>temperaturas mais altas</strong> do que regiões fora da cidade (áreas rurais ou periféricas com vegetação abundante). Esse fenômeno climático é chamado de <strong>ilhas de calor urbanas</strong>.</p>
+
+  <p>O nome "ilha" vem da imagem visual: se desenhássemos um mapa térmico da cidade, veríamos uma <strong>"ilha" mais quente</strong> no centro, cercada por um "oceano" mais frio nas periferias e zonas rurais.</p>
+
+  <div class="diagram">
+    <svg viewBox="0 0 700 240" xmlns="http://www.w3.org/2000/svg">
+      <text x="350" y="22" text-anchor="middle" font-family="Fraunces,serif" font-size="16" font-weight="700" fill="#1e3a52">Perfil térmico de uma cidade — Ilha de Calor</text>
+      <!-- Eixos -->
+      <line x1="60" y1="200" x2="660" y2="200" stroke="#1a1612" stroke-width="2"/>
+      <line x1="60" y1="50" x2="60" y2="200" stroke="#1a1612" stroke-width="2"/>
+      <text x="40" y="60" text-anchor="end" font-size="10" font-family="JetBrains Mono">33°C</text>
+      <text x="40" y="130" text-anchor="end" font-size="10" font-family="JetBrains Mono">29°C</text>
+      <text x="40" y="200" text-anchor="end" font-size="10" font-family="JetBrains Mono">25°C</text>
+      <!-- Curva -->
+      <path d="M 60 165 L 130 158 L 200 130 L 280 95 L 350 70 L 420 78 L 490 110 L 570 150 L 660 168" 
+            stroke="#b85042" stroke-width="3" fill="none"/>
+      <!-- Ícones de zonas -->
+      <text x="95" y="220" text-anchor="middle" font-size="10" font-family="Inter" fill="#4a5d3a">Zona Rural</text>
+      <text x="200" y="220" text-anchor="middle" font-size="10" font-family="Inter" fill="#5a4a38">Periferia</text>
+      <text x="280" y="220" text-anchor="middle" font-size="10" font-family="Inter" fill="#5a4a38">Comércio</text>
+      <text x="350" y="220" text-anchor="middle" font-size="10" font-family="Inter" fill="#b85042" font-weight="700">CENTRO</text>
+      <text x="420" y="220" text-anchor="middle" font-size="10" font-family="Inter" fill="#5a4a38">Residencial</text>
+      <text x="490" y="220" text-anchor="middle" font-size="10" font-family="Inter" fill="#4a5d3a">Área verde</text>
+      <text x="600" y="220" text-anchor="middle" font-size="10" font-family="Inter" fill="#4a5d3a">Periferia rural</text>
+    </svg>
+    <div class="diagram-caption">A temperatura sobe à medida que entramos no núcleo urbano consolidado</div>
+  </div>
+
+  <h3>Os seis fatores que produzem ilhas de calor (decorar!)</h3>
+  <ol class="clean">
+    <li><strong>Materiais com baixo albedo</strong> — Asfalto, paredes de concreto, telhas de barro e amianto têm <strong>elevada capacidade de absorção do calor</strong>. Eles "engolem" a radiação solar durante o dia e devolvem à noite (por isso a cidade demora a esfriar). <strong>Albedo baixo = pouca reflexão = muita absorção.</strong></li>
+    <li><strong>Falta de áreas com vegetação</strong> — Sem árvores, falta a <strong>evapotranspiração</strong> (processo que esfria naturalmente o ambiente, como um "ar-condicionado natural").</li>
+    <li><strong>Impermeabilização do solo</strong> — Calçamento, asfalto, bueiros e galerias <strong>desviam a água da chuva rapidamente</strong>. Sem água parada no solo, não há evaporação — e a evaporação é uma das principais formas de resfriamento natural.</li>
+    <li><strong>Concentração de edifícios altos</strong> — Os arranha-céus formam um "<strong>cânion urbano</strong>" que <strong>interfere na circulação dos ventos</strong>, impedindo que o vento dissipe o calor.</li>
+    <li><strong>Poluição atmosférica</strong> — Material particulado e gases <strong>retêm a radiação infravermelha</strong> emitida pelo solo, criando um efeito-estufa em escala microclimática.</li>
+    <li><strong>Energia liberada por veículos, residências e indústrias</strong> — Motores de combustão interna, ar-condicionado, fornos industriais — tudo emite <strong>calor antropogênico</strong> que aquece a atmosfera local.</li>
+  </ol>
+
+  <div class="box complement">
+    <span class="tag">Complemento para melhor compreensão</span>
+    <p><strong>Albedo</strong> é a <strong>capacidade de uma superfície de refletir a radiação solar</strong>, expressa de 0 (absorve tudo) a 1 (reflete tudo). Neve fresca tem albedo ~0,9; asfalto tem ~0,1. Por isso o asfalto esquenta tanto: ele <strong>absorve 90% da radiação</strong>. Esse conceito também é fundamental para entender o aquecimento global e o derretimento das calotas polares (perda de gelo = perda de albedo = mais aquecimento → ciclo de feedback positivo).</p>
+  </div>
+
+  <h3>Consequências sociais e ambientais</h3>
+  <ul class="clean">
+    <li>Aumento do consumo de energia (mais ar-condicionado);</li>
+    <li>Maior incidência de doenças respiratórias (a poluição fica concentrada);</li>
+    <li>Deslocamento de chuvas — chuvas mais intensas, concentradas e localizadas (efeito conhecido como <strong>"chuvas de verão" violentas em São Paulo</strong>);</li>
+    <li>Mortalidade por hipertermia em ondas de calor — geralmente atinge <strong>idosos e populações pobres</strong> sem ar-condicionado.</li>
+  </ul>
+</section>
+
+<!-- ===================== CAPÍTULO 9: INVERSÃO TÉRMICA ===================== -->
+<section id="cap9">
+  <div class="chapter-num">Capítulo 09 · Bloco Ambiental</div>
+  <h2>Fenômenos microclimáticos: inversão térmica</h2>
+  <p class="section-lead">Em condições normais, o ar quente sobe e o frio desce. Mas em algumas manhãs de inverno, esse padrão se inverte — e o resultado pode ser fatal.</p>
+
+  <h3>Conceito direto do slide</h3>
+  <p>Inversão térmica é a <strong>inversão das camadas atmosféricas</strong>, de maneira que <strong>a massa de ar fria permaneça em pequenas altitudes</strong> e a massa de ar quente se concentre nas elevadas altitudes. Isso causa uma <strong>desestabilização momentânea da circulação atmosférica</strong>.</p>
+
+  <h3>Por que isso acontece?</h3>
+  <p>Para entender, vamos comparar o <strong>fluxo normal</strong> com a <strong>inversão</strong>:</p>
+
+  <div class="diagram">
+    <svg viewBox="0 0 700 260" xmlns="http://www.w3.org/2000/svg">
+      <text x="350" y="22" text-anchor="middle" font-family="Fraunces,serif" font-size="16" font-weight="700" fill="#1e3a52">Fluxo normal vs. Inversão térmica</text>
+
+      <!-- FLUXO NORMAL -->
+      <text x="170" y="50" text-anchor="middle" font-family="JetBrains Mono" font-size="12" font-weight="700" fill="#4a5d3a">FLUXO NORMAL</text>
+      <rect x="40" y="60" width="260" height="50" fill="#a3c1d9"/>
+      <text x="170" y="90" text-anchor="middle" fill="#1e3a52" font-family="Inter" font-size="13" font-weight="600">Ar frio (alta altitude)</text>
+      <rect x="40" y="110" width="260" height="50" fill="#e8a87c"/>
+      <text x="170" y="140" text-anchor="middle" fill="#5a1f1a" font-family="Inter" font-size="13" font-weight="600">Ar quente (perto do solo)</text>
+      <!-- setas -->
+      <path d="M 170 200 L 170 165" stroke="#b85042" stroke-width="3" marker-end="url(#arrow2)"/>
+      <text x="170" y="220" text-anchor="middle" font-size="10" font-family="Inter" fill="#5a4a38">Convecção: ar quente sobe,</text>
+      <text x="170" y="235" text-anchor="middle" font-size="10" font-family="Inter" fill="#5a4a38">poluentes se dispersam ↑</text>
+
+      <!-- INVERSÃO -->
+      <text x="530" y="50" text-anchor="middle" font-family="JetBrains Mono" font-size="12" font-weight="700" fill="#b85042">INVERSÃO TÉRMICA</text>
+      <rect x="400" y="60" width="260" height="50" fill="#e8a87c"/>
+      <text x="530" y="90" text-anchor="middle" fill="#5a1f1a" font-family="Inter" font-size="13" font-weight="600">Ar quente (alta altitude)</text>
+      <rect x="400" y="110" width="260" height="50" fill="#a3c1d9"/>
+      <text x="530" y="140" text-anchor="middle" fill="#1e3a52" font-family="Inter" font-size="13" font-weight="600">Ar frio (perto do solo) — APRISIONADO</text>
+      <!-- setas bloqueadas -->
+      <line x1="490" y1="180" x2="570" y2="180" stroke="#b85042" stroke-width="3"/>
+      <line x1="490" y1="180" x2="500" y2="170" stroke="#b85042" stroke-width="3"/>
+      <line x1="490" y1="180" x2="500" y2="190" stroke="#b85042" stroke-width="3"/>
+      <line x1="570" y1="180" x2="560" y2="170" stroke="#b85042" stroke-width="3"/>
+      <line x1="570" y1="180" x2="560" y2="190" stroke="#b85042" stroke-width="3"/>
+      <text x="530" y="210" text-anchor="middle" font-size="10" font-family="Inter" fill="#5a4a38">Sem convecção. Poluentes</text>
+      <text x="530" y="225" text-anchor="middle" font-size="10" font-family="Inter" fill="#5a4a38">ficam presos perto do solo ✗</text>
+
+      <defs>
+        <marker id="arrow2" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+          <polygon points="0 0, 10 3, 0 6" fill="#b85042"/>
+        </marker>
+      </defs>
+    </svg>
+    <div class="diagram-caption">Na inversão, o ar frio (mais denso) fica preso perto do chão, bloqueando a subida do ar quente</div>
+  </div>
+
+  <h3>O processo passo a passo</h3>
+  <ol class="clean">
+    <li><strong>Quando ocorre:</strong> Entre a <strong>madrugada e o início da manhã</strong>, intensificado no <strong>inverno</strong>.</li>
+    <li><strong>O que faz o ar frio ficar embaixo:</strong> O ar frio tem <strong>maior densidade</strong> que o ar quente — é "mais pesado". Então ele permanece aprisionado em níveis atmosféricos mais baixos.</li>
+    <li><strong>O que impede a circulação:</strong> A camada quente acima funciona como uma <strong>"tampa"</strong>. O ar quente ali em cima não desce e o frio embaixo não sobe. A <strong>corrente natural de convecção</strong> é interrompida.</li>
+    <li><strong>O fim do fenômeno:</strong> Ao nascer do sol, o solo é aquecido e a massa de ar das camadas inferiores também esquenta — o ar quente próximo ao solo então sobe novamente, restaurando a convecção. <strong>O fenômeno é temporário</strong>, dura até o meio da manhã.</li>
+  </ol>
+
+  <div class="box warning">
+    <span class="tag">Por que é perigoso nas cidades?</span>
+    <p>Sem circulação atmosférica, todos os <strong>poluentes emitidos pela cidade</strong> (gases dos carros, fumaça das indústrias) ficam <strong>presos no nível em que respiramos</strong>. A concentração de monóxido de carbono, ozônio troposférico e material particulado dispara, agravando doenças respiratórias (asma, bronquite, infarto). Em cidades como São Paulo, durante o inverno, as autoridades emitem <strong>alertas de qualidade do ar</strong> justamente por causa da inversão térmica.</p>
+  </div>
+
+  <div class="box exam">
+    <span class="tag">Atenção vestibular</span>
+    <p>NÃO confunda <strong>inversão térmica</strong> (fenômeno atmosférico natural agravado pela poluição) com <strong>chuva ácida</strong> (poluição que se mistura com vapor d'água e cai como chuva ácida) nem com <strong>efeito estufa</strong> (acúmulo global de gases). São três coisas diferentes que aparecem juntas em provas-pegadinha.</p>
+  </div>
+
+  <div class="box complement">
+    <span class="tag">Complemento para melhor compreensão</span>
+    <p>A inversão térmica <strong>existe naturalmente em qualquer lugar</strong> do planeta — é um fenômeno físico básico. O problema é que, em <strong>cidades</strong>, ela <strong>aprisiona poluentes</strong> que de outra forma seriam dispersos. Ou seja: o fenômeno é natural, mas suas <strong>consequências graves são produto da urbanização</strong>. Esse tipo de raciocínio (natural + ação humana = problema ambiental) é exatamente o que vestibulares como ENEM, FUVEST e UNICAMP adoram cobrar.</p>
+  </div>
+</section>
+
+<!-- ===================== CAPÍTULO 10: LIXO ===================== -->
+<section id="cap10">
+  <div class="chapter-num">Capítulo 10 · Bloco Ambiental</div>
+  <h2>Impactos ecossistêmicos: o manejo do lixo</h2>
+  <p class="section-lead">Toda cidade produz toneladas de resíduos diariamente. Para onde isso vai? E por que esse problema é estrutural, não individual?</p>
+
+  <h3>A causa estrutural</h3>
+  <p>Como diz o slide: o problema do lixo está atrelado ao <strong>modelo/padrão de consumo da sociedade capitalista atual</strong>, que <strong>não respeita</strong>:</p>
+  <ul class="clean">
+    <li>Os <strong>ritmos de regeneração da natureza</strong> (extraímos recursos mais rápido do que a natureza repõe);</li>
+    <li>A <strong>capacidade da natureza em receber tais rejeitos</strong> (descartamos mais do que o planeta consegue absorver).</li>
+  </ul>
+  <p>Em outras palavras: é um problema do <strong>modelo de produção e consumo</strong>, não apenas dos hábitos individuais. Não adianta fazer a coleta seletiva em casa se a indústria continua produzindo bilhões de embalagens descartáveis por mês.</p>
+
+  <h3>As cinco principais formas de destinação do lixo</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Destinação</th><th>O que é</th><th>Avaliação</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>Compostagem</strong></td>
+          <td>Degradação biológica da <strong>matéria orgânica</strong>, transformando-a em adubo natural.</td>
+          <td>✅ Ambientalmente excelente; reduz lixo em até 50% (a fração orgânica do lixo doméstico é enorme).</td>
+        </tr>
+        <tr>
+          <td><strong>Incineração</strong></td>
+          <td><strong>Queima do lixo</strong> em áreas abertas ou em incineradores controlados.</td>
+          <td>⚠️ Reduz volume, mas <strong>emite gases tóxicos</strong> (dioxinas) e CO₂. Em áreas abertas é altamente poluente.</td>
+        </tr>
+        <tr>
+          <td><strong>Aterramento (aterro sanitário)</strong></td>
+          <td><strong>Compressão e enterramento</strong> do lixo em terraços, com camadas de solo, mantas impermeáveis e drenagem de chorume.</td>
+          <td>✅ É a forma adequada para o "rejeito final"; muito melhor que o lixão a céu aberto.</td>
+        </tr>
+        <tr>
+          <td><strong>Reúso (3 Rs)</strong></td>
+          <td><strong>Reduzir</strong> o consumo, <strong>Reutilizar</strong> materiais e <strong>Reciclar</strong>.</td>
+          <td>✅ A hierarquia importa: REDUZIR é o mais eficaz; reciclar vem por último.</td>
+        </tr>
+        <tr>
+          <td><strong>Logística reversa</strong></td>
+          <td>Após uso, o material <strong>retorna à indústria que o produziu</strong>, dando novo uso ou destinação.</td>
+          <td>✅ Obrigatória para pilhas, pneus, lâmpadas, eletrônicos (Política Nacional de Resíduos Sólidos, 2010).</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Tempo de decomposição (decore os principais!)</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Material</th><th>Tempo de decomposição</th></tr></thead>
+      <tbody>
+        <tr><td>Papel</td><td>De 3 a 6 meses</td></tr>
+        <tr><td>Pano</td><td>De 6 meses a 1 ano</td></tr>
+        <tr><td>Filtro de cigarro</td><td>Mais de 5 anos</td></tr>
+        <tr><td>Madeira pintada</td><td>Mais de 13 anos</td></tr>
+        <tr><td>Nylon</td><td>Mais de 20 anos</td></tr>
+        <tr><td>Metal (lata de aço)</td><td>Mais de 100 anos</td></tr>
+        <tr><td>Alumínio (lata de refrigerante)</td><td>Mais de 200 anos</td></tr>
+        <tr><td>Plástico</td><td>Mais de 400 anos</td></tr>
+        <tr><td>Vidro</td><td>Mais de 1.000 anos</td></tr>
+        <tr><td>Borracha (pneu)</td><td><strong>Indeterminado</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="box exam">
+    <span class="tag">Hierarquia dos 3 Rs (memorize!)</span>
+    <p>A ordem não é aleatória — é uma hierarquia de eficácia ambiental:<br>
+    <strong>1º REDUZIR</strong> (consumir menos) > <strong>2º REUTILIZAR</strong> (usar de novo) > <strong>3º RECICLAR</strong> (transformar em outro produto).<br>
+    A reciclagem <strong>já demanda gasto energético</strong>; reduzir e reutilizar não. Por isso, "ser ambientalmente correto" começa <strong>antes do descarte</strong>, não depois.</p>
+  </div>
+
+  <h3>Lixão × Aterro sanitário (diferença essencial)</h3>
+  <div class="concept-grid">
+    <div class="concept" style="border-left-color:#b85042">
+      <div class="label">Errado</div>
+      <div class="term">Lixão</div>
+      <p>Despejo a céu aberto, sem controle. Polui o solo (chorume), o ar (gases) e a água (lençol freático). Atrai vetores de doenças. <strong>Proibido pela Lei 12.305/2010</strong>, mas ainda existe em parte do Brasil.</p>
+    </div>
+    <div class="concept" style="border-left-color:#4a5d3a">
+      <div class="label">Correto</div>
+      <div class="term">Aterro Sanitário</div>
+      <p>Áreas planejadas, com <strong>impermeabilização do solo</strong>, captação de <strong>chorume</strong> e <strong>biogás</strong>, monitoramento ambiental. O lixo é compactado em camadas e coberto com terra.</p>
+    </div>
+  </div>
+
+  <div class="box complement">
+    <span class="tag">Complemento para melhor compreensão</span>
+    <p>A <strong>Política Nacional de Resíduos Sólidos (PNRS), Lei 12.305/2010</strong>, é leitura obrigatória sobre o tema. Ela instituiu: (1) o fim dos lixões; (2) a obrigatoriedade da <strong>logística reversa</strong> para pilhas, baterias, pneus, lâmpadas, eletrônicos, agrotóxicos e óleos lubrificantes; (3) a coleta seletiva como diretriz nacional; (4) a <strong>responsabilidade compartilhada</strong> (consumidor + comércio + indústria + poder público). Apesar de ser de 2010, vários municípios brasileiros ainda não cumprem essa lei — o que rende boas questões dissertativas sobre falhas de aplicação.</p>
+  </div>
+</section>
+
+<!-- ===================== CAPÍTULO 11: PEGADINHAS ===================== -->
+<section id="cap11">
+  <div class="chapter-num">Capítulo 11 · Revisão estratégica</div>
+  <h2>Pegadinhas e confusões clássicas</h2>
+  <p class="section-lead">Os erros recorrentes em vestibular se repetem ano após ano. Domine essas distinções e saia na frente.</p>
+
+  <div class="pegadinha">
+    <div class="q">1) Município ≠ Cidade</div>
+    <div class="a">Município é a unidade administrativa (com prefeitura), que <strong>contém</strong> uma cidade (zona urbana) <strong>e</strong> uma zona rural. Cidade é só a zona urbana.</div>
+  </div>
+
+  <div class="pegadinha">
+    <div class="q">2) Megacidade ≠ Megalópole</div>
+    <div class="a"><strong>Megacidade</strong> = uma única aglomeração urbana com mais de 10 milhões de hab. <strong>Megalópole</strong> = uma região formada pela conurbação ou conexão funcional de várias metrópoles. Ex.: BosWash (EUA).</div>
+  </div>
+
+  <div class="pegadinha">
+    <div class="q">3) Cidade Global ≠ Cidade grande</div>
+    <div class="a">Cairo tem mais de 20 milhões de habitantes (megacidade), mas <strong>não é</strong> uma cidade global. Já Zurique tem ~400 mil habitantes e <strong>é</strong> considerada cidade global por sua centralidade financeira. <strong>Tamanho não basta</strong>; o critério é influência econômica/política/cultural global.</div>
+  </div>
+
+  <div class="pegadinha">
+    <div class="q">4) Conurbação ≠ Região Metropolitana</div>
+    <div class="a"><strong>Conurbação</strong> é um <strong>fenômeno físico</strong> (manchas urbanas se fundindo). <strong>Região Metropolitana</strong> é uma <strong>figura jurídica</strong> instituída por lei estadual para integrar gestão de serviços comuns (transporte, saneamento). Há regiões metropolitanas sem conurbação completa, e vice-versa.</div>
+  </div>
+
+  <div class="pegadinha">
+    <div class="q">5) Urbanização ≠ Crescimento das cidades</div>
+    <div class="a">Urbanização é um conceito <strong>relativo</strong> (% de gente em cidade ÷ população total). A população rural pode até crescer em números absolutos, mas se a urbana cresce mais rápido, o país está se urbanizando. <strong>É proporção, não tamanho.</strong></div>
+  </div>
+
+  <div class="pegadinha">
+    <div class="q">6) Inversão térmica ≠ Efeito estufa ≠ Ilha de calor</div>
+    <div class="a">Os três são fenômenos atmosféricos diferentes. <strong>Inversão térmica</strong>: aprisionamento local de poluentes. <strong>Ilha de calor</strong>: aquecimento microclimático de áreas urbanas. <strong>Efeito estufa</strong>: fenômeno global, retenção de calor pela atmosfera por gases (CO₂, CH₄). Não confunda escalas!</div>
+  </div>
+
+  <div class="pegadinha">
+    <div class="q">7) Reciclagem ≠ Solução final</div>
+    <div class="a">A reciclagem é importante, mas <strong>não é o topo da hierarquia ambiental</strong>. <strong>Reduzir</strong> o consumo é mais eficaz. Bancas que cobram a "ordem" dos 3 Rs estão checando se você sabe disso.</div>
+  </div>
+
+  <div class="pegadinha">
+    <div class="q">8) Êxodo rural ≠ Migração</div>
+    <div class="a"><strong>Êxodo rural</strong> é um tipo específico de migração: <strong>do campo para a cidade</strong>. "Migração" é o termo amplo (pode ser cidade-cidade, região-região, internacional). Toda êxodo rural é migração; nem toda migração é êxodo rural.</div>
+  </div>
+</section>
+
+<!-- ===================== CAPÍTULO 12: O QUE MAIS CAI ===================== -->
+<section id="cap12">
+  <div class="chapter-num">Capítulo 12 · Estratégia de prova</div>
+  <h2>O que mais cai em prova</h2>
+  <p class="section-lead">Concentre seu tempo de revisão nos tópicos com maior recorrência histórica nos grandes vestibulares e no ENEM.</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Tema</th><th>Forma de cobrança</th><th>Onde mais cai</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Êxodo rural (1940-80)</strong></td><td>Causas, consequências, dados percentuais</td><td>ENEM, FUVEST, UNICAMP, UERJ</td></tr>
+        <tr><td><strong>Hierarquia urbana brasileira</strong></td><td>Identificar nível de uma cidade dada</td><td>FUVEST, UNESP, vestibulares regionais</td></tr>
+        <tr><td><strong>Conurbação/Metrópole/Megacidade</strong></td><td>Diferenciar conceitos, dar exemplos</td><td>Todos os grandes vestibulares</td></tr>
+        <tr><td><strong>Cidades globais</strong></td><td>Critérios, exemplos, papel no sistema-mundo</td><td>FUVEST, UNICAMP, UFRJ</td></tr>
+        <tr><td><strong>Ilha de calor</strong></td><td>Causas (6 fatores) e consequências</td><td>ENEM, ITA, vestibulares com viés ambiental</td></tr>
+        <tr><td><strong>Inversão térmica</strong></td><td>Mecanismo físico + relação com poluição</td><td>ENEM, FUVEST, UNESP</td></tr>
+        <tr><td><strong>Gentrificação e segregação</strong></td><td>Análise de imagens + interpretação social</td><td>UNICAMP (sempre!), UERJ, ENEM</td></tr>
+        <tr><td><strong>Especulação imobiliária</strong></td><td>Definição + relação com déficit habitacional</td><td>UFRGS, UFPR, UFMG</td></tr>
+        <tr><td><strong>Manejo de lixo / 3Rs / PNRS</strong></td><td>Hierarquia das ações + tempos de decomposição</td><td>ENEM (recorrente), provas com pegada sustentável</td></tr>
+        <tr><td><strong>Mobilidade urbana</strong></td><td>Causa-consequência do modelo rodoviarista</td><td>ENEM, UNICAMP, FUVEST</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Tópicos avançados (para vestibulares concorridos)</h3>
+  <div class="box tip">
+    <span class="tag">Aprofundamento</span>
+    <p>Para <strong>FUVEST 2ª fase, UNICAMP 2ª fase, ITA, IME</strong>, vá além e estude:</p>
+    <ul class="clean">
+      <li><strong>Teoria das localidades centrais (Christaller)</strong> — modelo que explica a hierarquia urbana por princípios geométricos.</li>
+      <li><strong>Conceito de "Direito à Cidade" (Henri Lefebvre, David Harvey)</strong> — fundamento teórico das pautas urbanas progressistas.</li>
+      <li><strong>Estatuto da Cidade (Lei 10.257/2001)</strong> — instrumento jurídico do planejamento urbano brasileiro.</li>
+      <li><strong>Smart Cities</strong> e <strong>cidades sustentáveis</strong> — debate contemporâneo.</li>
+      <li><strong>Geografia urbana crítica</strong> — Milton Santos e a "urbanização corporativa" no Brasil.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== CAPÍTULO 13: VÍDEOS ===================== -->
+<section id="cap13">
+  <div class="chapter-num">Capítulo 13 · Recursos de estudo</div>
+  <h2>Vídeos completos no YouTube</h2>
+  <p class="section-lead">Lista de aulas completas com os professores mais reconhecidos pelos vestibulandos brasileiros. Como em alguns casos os vídeos específicos podem mudar de URL, indicamos sempre o canal e a busca confiável.</p>
+
+  <div class="video-grid">
+    <div class="video">
+      <div class="channel">Curso Enem Gratuito · Prof. Cláudio Hansen</div>
+      <div class="vtitle">Urbanização Brasileira — aula completa</div>
+      <p>Busque no YouTube: <em>"urbanização brasileira Curso Enem Gratuito"</em>. Cobre todas as fases da urbanização do Brasil em didática voltada ao ENEM.</p>
+    </div>
+
+    <div class="video">
+      <div class="channel">Geobrasil · Prof. Eduardo Spinoza</div>
+      <div class="vtitle">Geografia Urbana — playlist</div>
+      <p>Canal Geobrasil tem playlist completa sobre geografia urbana, conceitos, hierarquia e problemas urbanos. Busca: <em>"Geobrasil geografia urbana"</em>.</p>
+    </div>
+
+    <div class="video">
+      <div class="channel">Descomplica</div>
+      <div class="vtitle">Hierarquia Urbana e Cidades Globais</div>
+      <p>Aulas de Geografia do Descomplica explicam a pirâmide hierárquica e o conceito de cidades globais com exemplos. Busca: <em>"Descomplica hierarquia urbana"</em>.</p>
+    </div>
+
+    <div class="video">
+      <div class="channel">Me Salva! ENEM</div>
+      <div class="vtitle">Urbanização e problemas urbanos</div>
+      <p>Playlist completa do Me Salva! sobre urbanização, com revisão visual e questões. Busca: <em>"Me Salva urbanização"</em>.</p>
+    </div>
+
+    <div class="video">
+      <div class="channel">Brasil Escola Oficial · Prof. Rodolfo Alves Pena</div>
+      <div class="vtitle">Ilhas de Calor e Inversão Térmica</div>
+      <p>Aulas separadas e didáticas para cada fenômeno microclimático. Busca: <em>"Brasil Escola ilhas de calor"</em> e <em>"Brasil Escola inversão térmica"</em>.</p>
+    </div>
+
+    <div class="video">
+      <div class="channel">Aula de Hoje · Prof. Marquinhos</div>
+      <div class="vtitle">Geografia Urbana — vestibular</div>
+      <p>Canal voltado para vestibulares concorridos, com profundidade conceitual. Busca: <em>"Aula de Hoje geografia urbana"</em>.</p>
+    </div>
+
+    <div class="video">
+      <div class="channel">Stoodi · Prof. Vinícius Lima</div>
+      <div class="vtitle">Conceitos de Geografia Urbana</div>
+      <p>Aulas curtas e diretas sobre cada conceito (cidade, metrópole, megacidade). Busca: <em>"Stoodi geografia urbana"</em>.</p>
+    </div>
+
+    <div class="video">
+      <div class="channel">Geografia com Atlas · Prof. Glauber</div>
+      <div class="vtitle">Urbanização brasileira em mapas</div>
+      <p>Canal especializado em explicar geografia com atlas interativos — ótimo para fixar a urbanização do Brasil. Busca: <em>"Geografia com Atlas urbanização"</em>.</p>
+    </div>
+
+    <div class="video">
+      <div class="channel">Canal Futura</div>
+      <div class="vtitle">Documentários sobre cidades</div>
+      <p>Documentários curtos sobre megacidades, favelas, mobilidade urbana — ótimos para ENEM dissertativo. Busca: <em>"Futura cidades"</em>.</p>
+    </div>
+
+    <div class="video">
+      <div class="channel">ProEnem · Prof. Lucas Lemos</div>
+      <div class="vtitle">Resíduos sólidos e PNRS</div>
+      <p>Aulas focadas em resíduos sólidos e Política Nacional de Resíduos Sólidos. Busca: <em>"ProEnem resíduos sólidos"</em>.</p>
+    </div>
+  </div>
+
+  <div class="box tip">
+    <span class="tag">Dica de método</span>
+    <p>Assista a um vídeo <strong>antes</strong> de revisar a teoria escrita (para ter o panorama) e a outro <strong>depois</strong> de fazer questões (para fechar dúvidas pontuais). Combinação visual + textual + exercícios é o que fixa.</p>
+  </div>
+</section>
+
+<!-- ===================== CAPÍTULO 14: REVISÃO FINAL ===================== -->
+<section id="cap14">
+  <div class="chapter-num">Capítulo 14 · Síntese</div>
+  <h2>Revisão final — o mapa mental da aula</h2>
+  <p class="section-lead">Se você esqueceu tudo e tem 5 minutos antes da prova, leia <strong>só</strong> esta seção.</p>
+
+  <div class="scheme">
+<b>━━━━━━━━━━ MAPA MENTAL DA GEOGRAFIA URBANA ━━━━━━━━━━</b>
+
+<b>1. CONCEITOS BASE</b>
+   ├─ URBANO ............... relação abstrata
+   ├─ CIDADE ............... materialização física (atividades 2ª e 3ª)
+   └─ URBANIZAÇÃO .......... processo: % urbana ÷ total
+
+<b>2. ESCALAS</b>
+   MUNICÍPIO → CIDADE → CONURBAÇÃO → METRÓPOLE → MEGACIDADE
+                                                      |
+                                              REDE URBANA → MEGALÓPOLE
+
+<b>3. HIERARQUIA URBANA (BR)</b>
+   1º Metrópole Global ........ SP, RJ
+   2º Metrópole Nacional ...... POA, CWB, BH, SSA, REC, FOR, BSB
+   3º Metrópole Regional ...... Belém, GYN, Campinas, MAO...
+   4º Centro Regional ......... São Luís, Cuiabá, Londrina...
+   5º Centro Sub-Regional ..... cidades médias
+   6º Centro Sub-Regional 2 ... cidades pequenas
+
+<b>4. URBANIZAÇÃO BRASILEIRA</b>
+   1500-1822 ... arquipélago rural
+   1822-1940 ... café + ferrovias + imigração
+   1940-1980 ... INVERSÃO RURAL-URBANA (27% → 69%)
+   1980-hoje ... 85% urbano + gentrificação + auto-segregação
+
+<b>5. PROBLEMAS URBANOS</b>
+   • Cidade dual (formal × ilegal)
+   • Especulação imobiliária
+   • Gentrificação (reforma → expulsão)
+   • Auto-segregação (condomínios murados)
+   • Movimento pendular / colapso da mobilidade
+
+<b>6. FENÔMENOS MICROCLIMÁTICOS</b>
+   • ILHAS DE CALOR ........ asfalto + sem vegetação +
+                              impermeabilização + edifícios
+                              + poluição + calor antrópico
+   • INVERSÃO TÉRMICA ...... ar frio EMBAIXO (denso),
+                              ar quente EM CIMA → poluentes
+                              presos perto do solo
+
+<b>7. LIXO E SUSTENTABILIDADE</b>
+   3 Rs (em ordem): REDUZIR > REUTILIZAR > RECICLAR
+   + Compostagem | Aterro sanitário | Logística reversa
+   + PNRS (Lei 12.305/2010) — fim dos lixões
+  </div>
+
+  <div class="box tip">
+    <span class="tag">Para fechar a aula</span>
+    <p>Geografia Urbana é um daqueles temas em que <strong>quem sabe explicar com clareza tira nota máxima</strong>. Não é necessário decorar números obscuros — é preciso entender <strong>processos, causas, consequências e exemplos concretos</strong>. Use <em>São Paulo</em> e <em>Rio de Janeiro</em> como "casos clínicos" mentais para qualquer pergunta urbana brasileira: a maioria dos fenômenos pode ser exemplificada com elas.</p>
+    <p>E lembre-se: a cidade não é apenas um cenário neutro. É <strong>produto</strong> e ao mesmo tempo <strong>produtor</strong> de relações sociais, econômicas e ambientais. Quando você entende isso, você não está mais decorando — você está fazendo <strong>geografia</strong>.</p>
+  </div>
+
+  <div class="box exam">
+    <span class="tag">Frase que pode salvar uma redação</span>
+    <p>"O processo de urbanização brasileira foi marcado pela <strong>velocidade</strong>, pela <strong>concentração espacial</strong> e pela <strong>profundidade da desigualdade</strong>: em poucas décadas, o país inverteu sua relação campo–cidade, mas o fez sem planejamento, gerando as <strong>cidades duais</strong> que persistem até hoje, materializadas no contraste entre o centro expandido valorizado e as periferias precárias."</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="ft-eyebrow">Fim da aula</div>
+  <h3>Bons estudos — e bons vestibulares.</h3>
+  <p>Aula construída a partir do material do Prof. Dr. Fernando Pinto Ribeiro, com complementação didática para vestibular avançado.</p>
+</footer>
+
+</body>
+</html>
